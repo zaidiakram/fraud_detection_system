@@ -1,4 +1,4 @@
-name: CI
+name: CICD Pipeline 
 on: [push, pull_request]
 jobs:
   test-and-build:
